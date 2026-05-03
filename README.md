@@ -1,5 +1,8 @@
 # 视频分析 (Video Analyzer)
 
+[![GitHub](https://img.shields.io/badge/GitHub-LEOWHC/video--analyzer--skill-blue?logo=github)](https://github.com/LEOWHC/video-analyzer-skill)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
 本地视频文件深度分析工具，基于 WorkBuddy Agent Skill 框架。
 
 对本地视频执行多维度分析：**抽帧 + 关键帧提取 + 语音转录 + OCR文字识别 + 多模态视觉理解**，适用于教程学习、产品演示解析、工作流逆向等场景。
